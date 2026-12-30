@@ -12,7 +12,7 @@ rust-version = "1.89"
 license = "MIT"
 description = "Secret scanning and age-based encryption primitives used by Dracon tooling"
 repository = "https://github.com/DraconDev/dracon-utilities"
-homepage = "https://github.com/DraconDev/dracon-utilities"
+homepage = "https://dracon.uk/crates"
 documentation = "https://docs.rs/dracon-security"
 
 [dependencies]
